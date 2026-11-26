@@ -1,0 +1,1 @@
+{"name":"Local: 1742-B","url":"d:\\Programming\\Codeforeces\\1742-B.py","tests":[{"id":1794773785096,"input":"3\n4\n1 1 1 1\n5\n8 7 1 3 4\n1\n5\n","output":"NO\nYES\nYES\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Programming\\Codeforeces\\1742-B.py","group":"local","local":true}
