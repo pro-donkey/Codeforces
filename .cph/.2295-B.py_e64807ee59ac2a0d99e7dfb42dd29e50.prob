@@ -1,0 +1,1 @@
+{"name":"Local: 2295-B","url":"d:\\Programming\\Codeforeces\\2295-B.py","tests":[{"id":1797001234109,"input":"3\n3\n3 1 2\n4\n4 3 2 1\n5\n1 2 3 4 5\n","output":"3\n3\n8\n"},{"id":1797001262750,"input":"1\n5\n1 2 3 4 5","output":"8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Programming\\Codeforeces\\2295-B.py","group":"local","local":true}

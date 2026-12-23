@@ -1,0 +1,1 @@
+{"name":"Local: 2272-B","url":"d:\\Programming\\Codeforeces\\2272-B.py","tests":[{"id":1796819494731,"input":"4\n2\nff\noo\n2\nfo\nof\n3\nfof\nofo\n1\nf\no\n","output":"0\n0\n1\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Programming\\Codeforeces\\2272-B.py","group":"local","local":true}

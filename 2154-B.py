@@ -46,25 +46,25 @@ def OUT(values):
 def solve():
     n = II()
     arr = LII()
-    mx_arr  = [arr[0]]*n 
+
+    mx_arr = [0] * n
     mx = arr[0]
-    for i in range(1,n):
-        mx = max(mx,arr[i])
+
+    for i in range(n):
+        mx = max(mx, arr[i])
         mx_arr[i] = mx
-    k = n 
-    if n % 2 == 0:
-        k = n - 1
-    cnt = 0
-    for j in range(1,k,2):
-        if arr[j] <= arr[j - 1] and arr[j] <= arr[j + 1]:
-            cnt += abs(2 * mx_arr[j] - arr[j-1] - arr[j + 1] - 2 )
-        elif arr[j] <= arr[j - 1] :
-            cnt += abs(mx_arr[j] - arr[j - 1] - 1)
-        elif arr[j] <= arr[j + 1]:
-            cnt += abs(mx_arr[j] - arr[j + 1] - 1)
 
-    print(cnt) 
+    ans = 0
 
+    for i in range(0, n, 2):
+        left = mx_arr[i - 1] if i > 0 else float('inf')
+        right = mx_arr[i + 1] if i + 1 < n else float('inf')
+
+        limit = min(left, right)
+
+        ans += max(0, arr[i] - limit + 1)
+
+    print(ans)
 def main():
     t = II()
     for _ in range(t):
